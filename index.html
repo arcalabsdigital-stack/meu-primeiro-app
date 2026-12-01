@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olá, eu sou o Marcos</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #1e3a5f 0%, #0b1120 60%);
+      color: #e2e8f0;
+    }
+
+    .card {
+      max-width: 560px;
+      width: 100%;
+      padding: 48px 40px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+      text-align: center;
+      animation: subir 0.8s ease-out;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 14px;
+      margin-bottom: 20px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #25d366;
+      background: rgba(37, 211, 102, 0.12);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+      background: linear-gradient(90deg, #ffffff, #7dd3fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #94a3b8;
+    }
+
+    p strong { color: #e2e8f0; }
+
+    .botao {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #0b1120;
+      background: #25d366;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .botao:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+    }
+
+    @keyframes subir {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="tag">Em construção</span>
+    <h1>Olá, eu sou o Marcos</h1>
+    <p>
+      Estou construindo um <strong>atendente virtual no WhatsApp</strong> que responde
+      clientes na hora, 24 horas por dia, e agenda atendimentos sem ninguém precisar
+      ficar no celular.
+    </p>
+    <a class="botao" href="#">Em breve</a>
+  </main>
+</body>
+</html>
